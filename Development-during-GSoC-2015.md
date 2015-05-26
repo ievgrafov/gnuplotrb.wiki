@@ -12,6 +12,7 @@ Objectives:
 - add tests for copy-on-update at least for Plot
 - add options handling for Dataset
 - write #clone for Dataset and Datablock
+
 Activities:
 - options (by name) for Plot + tests
 - Datablock, Dataset, Plot copy-on-update
