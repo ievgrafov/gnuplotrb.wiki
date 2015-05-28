@@ -36,5 +36,5 @@ On this page I will share my Activities and Objectives during this summer.
 
 #### Activities:
 - update travis config with ruby 2.1 and 2.2 versions
-- create travis config to test against osx
+- create travis config to test against osx (Travis doesn't allow to create a matrix with both linux and osx machines, but config may be used to test gem on osx from time to time just replacing default config with it)
 - docs for Plot and Dataset
