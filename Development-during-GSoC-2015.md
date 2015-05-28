@@ -1,4 +1,4 @@
-On this page I will share my Activities and Objects during this summer.
+On this page I will share my Activities and Objectives during this summer.
 
 ### 25.05
 #### Objectives:
@@ -28,3 +28,13 @@ On this page I will share my Activities and Objects during this summer.
 - write #clone for Dataset and Datablock
 - rethink updating datablocks
 - add tests for copy-on-update behaviour on modifying Plot options
+
+### 28.05
+#### Objectives:
+- take a close look at Hamster
+- use hamster to replace currently used containers (set/array)
+
+#### Activities:
+- update travis config with ruby 2.1 and 2.2 versions
+- create travis config to test against osx
+- docs for Plot and Dataset
