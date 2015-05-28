@@ -32,7 +32,7 @@ On this page I will share my Activities and Objectives during this summer.
 ### 28.05
 #### Objectives:
 - take a close look at Hamster
-- use hamster to replace currently used containers (set/array)
+- use hamster to replace currently used containers (hash/array)
 
 #### Activities:
 - update travis config with ruby 2.1 and 2.2 versions
