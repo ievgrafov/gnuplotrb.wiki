@@ -1,40 +1,50 @@
 On this page I will share my Activities and Objectives during this summer.
 
-### 25.05
-#### Objectives:
+## Week 1.
+#### 25.05
+###### Objectives:
 - make Plot work with options by their names
 - test options (see prev)
 - update already existing code to copy-on-update
 
-### 26.05
-#### Objectives:
+#### 26.05
+###### Objectives:
 - reduce complexity of Datablock#initialize
 - add tests for copy-on-update at least for Plot
 - add options handling for Dataset
 - write #clone for Dataset and Datablock
 
-#### Activities:
+###### Activities:
 - options (by name) for Plot + tests
 - Datablock, Dataset, Plot copy-on-update
 
-### 27.05
-#### Objectives:
+#### 27.05
+###### Objectives:
 - take a look at datasheets in Daru
 - update travis config with jruby
 - document Plot and Dataset
 
-#### Activities:
+###### Activities:
 - add options handling for Dataset
 - write #clone for Dataset and Datablock
 - rethink updating datablocks
 - add tests for copy-on-update behaviour on modifying Plot options
 
-### 28.05
-#### Objectives:
+#### 28.05
+###### Objectives:
 - take a close look at Hamster
 - use hamster to replace currently used containers (hash/array)
 
-#### Activities:
+###### Activities:
 - update travis config with ruby 2.1 and 2.2 versions
 - create travis config to test against osx (Travis doesn't allow to create a matrix with both linux and osx machines, but config may be used to test gem on osx from time to time just replacing default config with it)
 - docs for Plot and Dataset
+
+#### 29.05
+###### Objectives:
+- cover installation process in readme
+- update "about me" page on github.io
+
+###### Activities:
+- replaced hash and array with hamster
+- covered dataset with tests
