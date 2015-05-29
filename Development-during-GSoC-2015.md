@@ -1,6 +1,9 @@
 On this page I will share my Activities and Objectives during this summer.
 
-## Week 1.
+## Weeks:
+[Week 1](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-1)
+
+### Week 1.
 #### 25.05
 ###### Objectives:
 - make Plot work with options by their names
