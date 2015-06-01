@@ -61,6 +61,6 @@ On this page I will share my Activities and Objectives during this summer.
 - cover Plot#update with specs
 
 ###### Activities:
-- cover installation process in readme
-- change Plot#update to avoid unnecessary copies
-- add example with big file (272Mb) and cover it in mailing list (https://groups.google.com/d/msg/sciruby-dev/lhWvb5hWc3k/QRmr1_PoFi0J)
+- covered installation process in readme
+- changed Plot#update to avoid unnecessary copies
+- added example with big file (272Mb) and wrote about it in mailing list (https://groups.google.com/d/msg/sciruby-dev/lhWvb5hWc3k/QRmr1_PoFi0J)
