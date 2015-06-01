@@ -1,7 +1,9 @@
 On this page I will share my Activities and Objectives during this summer.
 
 ## Weeks:
-[Week 1](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-1)
+[Week 1 (25.05 - 29.05)](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-1)
+
+[Week 2 (01.06 - 05.06](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-2)
 
 ### Week 1.
 #### 25.05
@@ -51,3 +53,14 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - replaced hash and array with hamster
 - covered dataset with tests
+
+### Week 2.
+#### 01.06
+###### Objectives:
+- prepare blog post about last week activities
+- cover Plot#update with specs
+
+###### Activities:
+- cover installation process in readme
+- change Plot#update to avoid unnecessary copies
+- add example with big file (272Mb) and cover it in mailing list (https://groups.google.com/d/msg/sciruby-dev/lhWvb5hWc3k/QRmr1_PoFi0J)
