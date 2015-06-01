@@ -3,7 +3,7 @@ On this page I will share my Activities and Objectives during this summer.
 ## Weeks:
 [Week 1 (25.05 - 29.05)](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-1)
 
-[Week 2 (01.06 - 05.06](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-2)
+[Week 2 (01.06 - 05.06)](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-2)
 
 ### Week 1.
 #### 25.05
