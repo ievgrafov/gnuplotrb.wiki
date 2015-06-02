@@ -64,3 +64,14 @@ On this page I will share my Activities and Objectives during this summer.
 - covered installation process in readme
 - changed Plot#update to avoid unnecessary copies
 - added example with big file (272Mb) and wrote about it in mailing list (https://groups.google.com/d/msg/sciruby-dev/lhWvb5hWc3k/QRmr1_PoFi0J)
+
+#### 02.06
+###### Objectives:
+- cover Plot#replot and Terminal with specs since some code is still untested
+- focus on staff features and methods from proposal to implement them before sharing the gem
+
+###### Activities:
+- posted in blog about progress during first week
+- covered Terminal options handling with specs
+- covered Plot#update with specs
+- found and fixed an issue with plotting to file (Ruby didn't wait for gnuplot to finish plotting)
