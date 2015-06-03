@@ -75,3 +75,12 @@ On this page I will share my Activities and Objectives during this summer.
 - covered Terminal options handling with specs
 - covered Plot#update with specs
 - found and fixed an issue with plotting to file (Ruby didn't wait for gnuplot to finish plotting)
+
+#### 03.06
+###### Objectives:
+- cover rest of Terminal with specs
+- focus on docs to make possible using gem by early end-users
+
+###### Activities:
+- covered Plot#replot with specs
+- add some small fixes and methods mentioned in proposal
