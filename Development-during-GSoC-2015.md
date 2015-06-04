@@ -84,3 +84,14 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - covered Plot#replot with specs
 - add some small fixes and methods mentioned in proposal
+
+#### 04.06
+###### Objectives:
+- fix :file option in Dataset#initialize
+- think about returning Dataset#clone call into Plot
+- make Dataset#initialize less complicated
+- focus on docs to make possible using gem by early end-users
+
+###### Activities:
+- covered Terminal with specs
+- fixed some Terminal's output features
