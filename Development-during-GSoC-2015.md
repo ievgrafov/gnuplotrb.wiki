@@ -95,3 +95,11 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - covered Terminal with specs
 - fixed some Terminal's output features
+
+#### 05.06
+###### Objectives:
+- learn more about iruby to use it in documenting (example notebooks)
+
+###### Activities:
+- fixed issue with not updating dataset if data stored in datablock even if options should be changed
+- added iRuby notebook with svg plots from Gnuplot (requires some changes to iRuby to do so)
