@@ -99,6 +99,7 @@ On this page I will share my Activities and Objectives during this summer.
 #### 05.06
 ###### Objectives:
 - learn more about iruby to use it in documenting (example notebooks)
+- test against osx (using travis)
 
 ###### Activities:
 - fixed issue with not updating dataset if data stored in datablock even if options should be changed
