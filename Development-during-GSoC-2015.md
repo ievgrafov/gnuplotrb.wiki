@@ -5,6 +5,8 @@ On this page I will share my Activities and Objectives during this summer.
 
 [Week 2 (01.06 - 05.06)](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-2)
 
+[Week 3 (08.06 - 12.06)](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-3)
+
 ### Week 1.
 #### 25.05
 ###### Objectives:
@@ -104,3 +106,9 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - fixed issue with not updating dataset if data stored in datablock even if options should be changed
 - added iRuby notebook with svg plots from Gnuplot (requires some changes to iRuby to do so)
+
+### Week 3.
+#### 08.06
+###### Objectives:
+- work on https://github.com/dilcom/pilot-gnuplot/issues/2
+- research more in handling gnuplot output
