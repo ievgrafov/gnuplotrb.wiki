@@ -112,3 +112,11 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Objectives:
 - work on https://github.com/dilcom/pilot-gnuplot/issues/2
 - research more in handling gnuplot output
+
+#### 09.06
+###### Objectives:
+- work on notebooks and samples
+###### Activities:
+- add terminal validation
+- add gnuplot version validation
+- https://github.com/dilcom/pilot-gnuplot/issues/2 closed
