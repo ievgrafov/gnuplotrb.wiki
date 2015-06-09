@@ -116,6 +116,7 @@ On this page I will share my Activities and Objectives during this summer.
 #### 09.06
 ###### Objectives:
 - work on notebooks and samples
+
 ###### Activities:
 - add terminal validation
 - add gnuplot version validation
