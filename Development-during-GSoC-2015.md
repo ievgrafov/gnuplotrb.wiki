@@ -121,3 +121,12 @@ On this page I will share my Activities and Objectives during this summer.
 - add terminal validation
 - add gnuplot version validation
 - https://github.com/dilcom/pilot-gnuplot/issues/2 closed
+
+#### 10.06
+###### Objectives:
+- try to move some parts to modules and include them into classes
+- add docs and see if there are some missing tests
+
+###### Activities:
+- added two iRuby notebooks
+- added nested options handling for Dataset
