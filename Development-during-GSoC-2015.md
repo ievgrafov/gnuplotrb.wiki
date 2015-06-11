@@ -130,3 +130,12 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - added two iRuby notebooks
 - added nested options handling for Dataset
+
+#### 11.06
+###### Objectives:
+- prepare existing parts for sharing with community
+
+###### Activities:
+- some of rubocop issues fixed
+- fixed a bug with Splot options (invalid inheritance)
+- created helper modules
