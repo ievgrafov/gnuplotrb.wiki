@@ -139,3 +139,11 @@ On this page I will share my Activities and Objectives during this summer.
 - some of rubocop issues fixed
 - fixed a bug with Splot options (invalid inheritance)
 - created helper modules
+
+#### 12.06
+###### Objectives:
+- add more axamples to notebooks
+- add notebook docs
+
+###### Activities:
+- docs improved
