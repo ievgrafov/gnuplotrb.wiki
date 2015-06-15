@@ -7,6 +7,8 @@ On this page I will share my Activities and Objectives during this summer.
 
 [Week 3 (08.06 - 12.06)](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-3)
 
+[Week 4 (15.06 - 19.06)](https://github.com/dilcom/pilot-gnuplot/wiki/Development-during-GSoC-2015#week-4)
+
 ### Week 1.
 #### 25.05
 ###### Objectives:
@@ -147,3 +149,12 @@ On this page I will share my Activities and Objectives during this summer.
 
 ###### Activities:
 - docs improved
+
+### Week 4.
+#### 15.06
+###### Objectives:
+- begin development of multiplot
+
+###### Activities:
+- added several notebooks
+- added notebooks readme
