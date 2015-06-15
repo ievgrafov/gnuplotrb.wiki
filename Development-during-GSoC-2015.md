@@ -158,3 +158,13 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - added several notebooks
 - added notebooks readme
+
+#### 16.06
+###### Objectives:
+- continue development of multiplot
+- add specs for error handling
+
+###### Activities:
+- added multiplot skeleton
+- resolved issue #6 (waiting for gnuplot to finish images)
+- semi-resolved issue #3 (handling gnuplot errors)
