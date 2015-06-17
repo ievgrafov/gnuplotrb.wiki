@@ -168,3 +168,20 @@ On this page I will share my Activities and Objectives during this summer.
 - added multiplot skeleton
 - resolved issue #6 (waiting for gnuplot to finish images)
 - semi-resolved issue #3 (handling gnuplot errors)
+
+
+#### 17.06
+###### Objectives:
+- start review session
+
+###### Activities:
+- moved plotting methods to mixed in module to avoid duplications
+- developed plotting part of multiplot
+
+#### 18.06
+###### Objectives:
+- review session
+
+###### Activities:
+- added a notebook
+- reviewed symengine wrapper in Ruby
