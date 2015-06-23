@@ -185,3 +185,23 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - added a notebook
 - reviewed symengine wrapper in Ruby
+
+### Week 5.
+#### 22.06
+
+###### Activities:
+- fixed several issues found by Alexej
+
+#### 23.06
+
+###### Objectives:
+- add iRuby support
+###### Activities:
+- renamed gem 'pilot-gnuplot' -> 'gnuplotrb'
+
+#### 24.06
+
+###### Objectives:
+- write blog post about last weeks
+###### Activities:
+- added iRuby support
