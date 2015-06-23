@@ -198,6 +198,7 @@ On this page I will share my Activities and Objectives during this summer.
 
 ###### Objectives:
 - add iRuby support
+
 ###### Activities:
 - renamed gem 'pilot-gnuplot' -> 'gnuplotrb'
 
@@ -205,5 +206,6 @@ On this page I will share my Activities and Objectives during this summer.
 
 ###### Objectives:
 - write blog post about last weeks
+
 ###### Activities:
 - added iRuby support
