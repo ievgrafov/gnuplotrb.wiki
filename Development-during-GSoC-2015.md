@@ -209,3 +209,12 @@ On this page I will share my Activities and Objectives during this summer.
 
 ###### Activities:
 - added iRuby support
+
+#### 25.06
+
+###### Objectives:
+- add specs for Splot or Multiplot
+
+###### Activities:
+- [post in blog](http://dilcom.github.io/gnuplotrb/2015/06/first_half_of_june_progress/)
+
