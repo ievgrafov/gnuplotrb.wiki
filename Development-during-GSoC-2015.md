@@ -213,8 +213,15 @@ On this page I will share my Activities and Objectives during this summer.
 #### 25.06
 
 ###### Objectives:
-- add specs for Splot or Multiplot
+- add examples
 
 ###### Activities:
 - [post in blog](http://dilcom.github.io/gnuplotrb/2015/06/first_half_of_june_progress/)
 
+#### 26.06
+
+###### Objectives:
+- add specs for Splot or Multiplot
+
+###### Activities:
+- added multiplot example and accepted pull request from Alexej with vector field example
