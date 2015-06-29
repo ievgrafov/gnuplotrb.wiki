@@ -229,7 +229,7 @@ On this page I will share my Activities and Objectives during this summer.
 - added multiplot example and accepted pull request from Alexej with vector field example
 
 ### Week 6.
-#### 22.06
+#### 29.06
 
 ###### Objectives:
 - add plot get\replace methods to Multiplot
