@@ -11,6 +11,8 @@ On this page I will share my Activities and Objectives during this summer.
 
 [Week 5 (22.06 - 26.06)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-5)
 
+[Week 6 (29.06 - 03.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-6)
+
 ### Week 1.
 #### 25.05
 ###### Objectives:
@@ -225,3 +227,9 @@ On this page I will share my Activities and Objectives during this summer.
 
 ###### Activities:
 - added multiplot example and accepted pull request from Alexej with vector field example
+
+### Week 6.
+#### 22.06
+
+###### Objectives:
+- add plot get\replace methods to Multiplot
