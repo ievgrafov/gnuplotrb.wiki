@@ -232,4 +232,14 @@ On this page I will share my Activities and Objectives during this summer.
 #### 29.06
 
 ###### Objectives:
-- add plot get\replace methods to Multiplot
+- add plot add/remove/replace/update methods to Multiplot
+
+#### 30.06
+
+###### Objectives:
+- add more specs for multiplot
+- add more specs for plots from daru
+
+###### Activities:
+- added plot add/remove/replace/update methods to Multiplot
+- splitted Dataset#initialize into several methods (avoid complexity)
