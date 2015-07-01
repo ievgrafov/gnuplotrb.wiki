@@ -243,3 +243,14 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - added plot add/remove/replace/update methods to Multiplot
 - splitted Dataset#initialize into several methods (avoid complexity)
+
+#### 01.07
+
+###### Objectives:
+- check code, specs and docs before midterm
+- try to make gem work on osx
+
+###### Activities:
+- added more specs for multiplot
+- added more specs for plots from daru
+- fixed plot from daru
