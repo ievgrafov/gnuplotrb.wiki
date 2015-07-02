@@ -254,3 +254,13 @@ On this page I will share my Activities and Objectives during this summer.
 - added more specs for multiplot
 - added more specs for plots from daru
 - fixed plot from daru
+
+#### 02.07
+
+###### Objectives:
+- check code, specs and docs before midterm
+- add missing Daru notebook
+
+###### Activities:
+- added jruby to test gem with it too
+- made gem work on osx
