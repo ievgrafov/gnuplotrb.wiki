@@ -264,3 +264,14 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - added jruby to test gem with it too
 - made gem work on osx
+
+#### 03.07
+
+###### Objectives:
+- test new IRuby support
+- add missing Daru notebook
+- check code, specs and docs
+- prepare new release
+
+###### Activities:
+- reimplement IRuby support (thanks Abinash for idea)
