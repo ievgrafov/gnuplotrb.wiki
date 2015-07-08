@@ -13,7 +13,7 @@ On this page I will share my Activities and Objectives during this summer.
 
 [Week 6 (29.06 - 03.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-6)
 
-[Week 7 (06.07 - 10.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-7
+[Week 7 (06.07 - 10.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-7)
 
 ### Week 1.
 #### 25.05
