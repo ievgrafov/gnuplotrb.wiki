@@ -278,7 +278,7 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - reimplement IRuby support (thanks Abinash for idea)
 
-### Week 6.
+### Week 7.
 #### 06.07
 
 ###### Objectives:
