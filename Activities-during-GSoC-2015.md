@@ -13,6 +13,8 @@ On this page I will share my Activities and Objectives during this summer.
 
 [Week 6 (29.06 - 03.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-6)
 
+[Week 7 (06.07 - 10.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-7
+
 ### Week 1.
 #### 25.05
 ###### Objectives:
@@ -275,3 +277,31 @@ On this page I will share my Activities and Objectives during this summer.
 
 ###### Activities:
 - reimplement IRuby support (thanks Abinash for idea)
+
+### Week 6.
+#### 06.07
+
+###### Objectives:
+- begin adding Animation
+
+###### Activities:
+- added midterm blog post during holidays
+
+#### 07.07
+
+###### Objectives:
+- continue Animation development
+
+###### Activities:
+- added Animation skeleton
+
+#### 08.07
+
+###### Objectives:
+- refactor Animation
+- check code with rubocop
+- maybe fix codeclimate issues
+
+###### Activities:
+- rewrite Multiplot a little to use its parts in Animation
+- improve Animation
