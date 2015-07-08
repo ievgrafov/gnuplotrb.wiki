@@ -1,7 +1,7 @@
 #### Intro
 To test gem against osx I created 'osx' branch with different travis config and git hook. So now each time I push changes to 'master' they are merged and pushed into 'osx' too and tested against mac os.
 
-#### Hook name:
+#### Hook file:
 .git/hooks/pre-push
 
 #### Hook contents:
