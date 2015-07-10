@@ -305,3 +305,24 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - rewrite Multiplot a little to use its parts in Animation
 - improve Animation
+
+#### 09.07
+
+###### Objectives:
+- test Animation
+- add notebook for Animation
+
+###### Activities:
+- fixed rubocop issues
+- several fixes&refactors in Multiplot and Animation
+- embedding Animation into iRuby
+
+#### 10.07
+
+###### Objectives:
+- check Animation docs
+- write list of notebooks in readme
+
+###### Activities:
+- added notebooks for Animation
+
