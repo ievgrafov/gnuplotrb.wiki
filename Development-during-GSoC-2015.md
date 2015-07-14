@@ -15,6 +15,8 @@ On this page I will share my Activities and Objectives during this summer.
 
 [Week 7 (06.07 - 10.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-7)
 
+[Week 8 (13.07 - 17.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-8)
+
 ### Week 1.
 #### 25.05
 ###### Objectives:
@@ -326,3 +328,15 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Activities:
 - added notebooks for Animation
 
+### Week 8.
+#### 13.07
+
+###### Objectives:
+- sciruby meeeting
+
+#### 14.07
+
+###### Objectives:
+- add defaults for DateTime indexes
+- add iRuby notebook to show this functionality
+- take a look at html plots
