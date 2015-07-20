@@ -17,6 +17,8 @@ On this page I will share my Activities and Objectives during this summer.
 
 [Week 8 (13.07 - 17.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-8)
 
+[Week 9 (20.07 - 24.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-9)
+
 ### Week 1.
 #### 25.05
 ###### Objectives:
@@ -340,3 +342,25 @@ On this page I will share my Activities and Objectives during this summer.
 - add defaults for DateTime indexes
 - add iRuby notebook to show this functionality
 - take a look at html plots
+
+#### 15.07
+
+###### Activities:
+- added defaults for DateTime indexes
+- added iRuby notebook to show this functionality
+
+### Week 9.
+#### 20.07
+
+###### Objectives:
+- start adding Approximation to fit data with function
+
+#### 21.07
+
+###### Activities:
+- implemented basics for Approximation
+
+###### Objectives:
+- make Dataset (and Approximation) plottable
+- add defaults for Approximation (often used functions such as polinomial, exp, sin etc)
+- maybe add iRuby notebook
