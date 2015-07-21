@@ -364,3 +364,14 @@ On this page I will share my Activities and Objectives during this summer.
 - make Dataset (and Approximation) plottable
 - add defaults for Approximation (often used functions such as polinomial, exp, sin etc)
 - maybe add iRuby notebook
+
+#### 22.07
+
+###### Activities:
+- made Dataset (and Approximation) plottable
+- rewrote Approximation as a method
+- added defaults for Approximation (often used functions such as polinomial, exp, sin etc)
+- added iRuby notebook
+
+###### Objectives:
+- work on docs(RDoc) and specs for Animation and GnuplotRB::fit
