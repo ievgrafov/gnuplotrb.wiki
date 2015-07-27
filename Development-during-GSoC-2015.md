@@ -19,6 +19,8 @@ On this page I will share my Activities and Objectives during this summer.
 
 [Week 9 (20.07 - 24.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-9)
 
+[Week 10 (27.07 - 31.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-10)
+
 ### Week 1.
 #### 25.05
 ###### Objectives:
@@ -375,3 +377,28 @@ On this page I will share my Activities and Objectives during this summer.
 
 ###### Objectives:
 - work on docs(RDoc) and specs for Animation and GnuplotRB::fit
+
+#### 24.07
+
+###### Activities:
+- added docs for Animation and ::fit
+
+###### Objectives:
+- review Alexej's code
+
+#### 25.07
+
+###### Activities:
+- added comments on Alexej's code
+
+###### Objectives:
+- test MixedModels and look through examples and notebooks
+
+### Week 10.
+#### 27.07
+
+###### Activities:
+- finished review of Alexej's MixedModels
+
+###### Objectives:
+- write specs for GnuplotRB (Animation and ::fit)
