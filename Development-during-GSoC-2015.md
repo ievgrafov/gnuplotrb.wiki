@@ -402,3 +402,21 @@ On this page I will share my Activities and Objectives during this summer.
 
 ###### Objectives:
 - write specs for GnuplotRB (Animation and ::fit)
+
+#### 28.07
+
+###### Activities:
+- added specs for Animation
+
+###### Objectives:
+- add specs (maybe as examples) for ::fit
+
+#### 29.07
+
+###### Activities:
+- added examples for ::fit
+
+###### Objectives:
+- fix error with fit output waiting
+- finish tests for ::fit
+
