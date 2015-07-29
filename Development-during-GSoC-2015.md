@@ -420,3 +420,14 @@ On this page I will share my Activities and Objectives during this summer.
 - fix error with fit output waiting
 - finish tests for ::fit
 
+#### 30.07
+
+###### Activities:
+- fixed error with waiting for output in fit
+- fixed race conditions in error handling
+- finished specs for fit
+
+###### Objectives (30-31.07):
+- add v0.3.0 release
+- add new version to rubygems
+- write post in blog
