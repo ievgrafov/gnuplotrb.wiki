@@ -21,6 +21,8 @@ On this page I will share my Activities and Objectives during this summer.
 
 [Week 10 (27.07 - 31.07)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-10)
 
+[Week 11 (03.08 - 07.08)](https://github.com/dilcom/gnuplotrb/wiki/Development-during-GSoC-2015#week-11)
+
 ### Week 1.
 #### 25.05
 ###### Objectives:
@@ -431,3 +433,14 @@ On this page I will share my Activities and Objectives during this summer.
 - add v0.3.0 release
 - add new version to rubygems
 - write post in blog
+
+### Week 11.
+#### 04.08
+
+###### Activities:
+- fixed tests and docs before release
+- released v0.3.0 of the gem
+- pushed new gem version to rubygems
+
+###### Objectives:
+- improve gem docs (issues #29 and #33)
