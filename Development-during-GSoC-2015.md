@@ -453,3 +453,11 @@ On this page I will share my Activities and Objectives during this summer.
 ###### Objectives:
 - fix #32: add destructive methods for GnuplotRB's objects
 - add tests and docs for new methods (#32)
+
+#### 07.08
+
+###### Activities:
+- added destructive update methods and tests for them
+
+###### Objectives
+- revise docs (#33)
