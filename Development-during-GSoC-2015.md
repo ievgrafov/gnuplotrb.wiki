@@ -444,3 +444,12 @@ On this page I will share my Activities and Objectives during this summer.
 
 ###### Objectives:
 - improve gem docs (issues #29 and #33)
+
+#### 06.08
+
+###### Activities:
+- updated gem docs with new links and notes
+
+###### Objectives:
+- fix #32: add destructive methods for GnuplotRB's objects
+- add tests and docs for new methods (#32)
