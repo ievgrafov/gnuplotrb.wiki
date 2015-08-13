@@ -461,3 +461,48 @@ On this page I will share my Activities and Objectives during this summer.
 
 ###### Objectives
 - revise docs (#33)
+
+#### 08.08
+
+###### Activities:
+- added specs for destructive methods
+
+###### Objectives
+- revise docs (#33)
+- add docs for destructive methods
+- update docs for YARD syntax
+
+#### 09.08
+
+###### Activities:
+- added docs for destructive methods
+- rewrote several classes's docs with YARD
+
+###### Objectives
+- revise docs (#33)
+- update docs for YARD syntax
+
+### Week 12.
+#### 11.08
+
+###### Activities:
+- end updating docs for YARD syntax
+
+###### Objectives:
+- fix notebooks (#33)
+
+#### 12.08
+
+###### Activities:
+- notebooks fixed
+
+###### Objectives:
+- update readme (see #33)
+
+#### 13-18.08
+
+###### Activities:
+- readme updated
+
+###### Objectives:
+- write blog post in SciRuby blog
